@@ -1,0 +1,24 @@
+# FocusFlow - .gitignore
+# Ignore node modules and build output
+node_modules/
+dist/
+build/
+
+# Environment files
+.env
+
+# IDEs and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+# Lockfiles
+package-lock.json
+yarn.lock
+
+# Python cache
+__pycache__/
+*.py[cod]
